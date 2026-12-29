@@ -25,40 +25,59 @@
   sample    Marks an invented example. Leave this out of your real deals
 */
 window.DEALS = [
-  {
-    type: "coupon", store: "Sample Threads", title: "30% off your whole order",
-    save: "30%", code: "SAMPLE30", category: "Fashion", url: "",
-    expires: "2027-03-31", added: "2026-12-29", note: "Orders over $50",
-    featured: true, sample: true
-  },
-  {
-    type: "deal", store: "Sample Gadgets", title: "Wireless earbuds with charging case",
-    price: 24.99, was: 49.98, currency: "USD", category: "Electronics", url: "",
-    expires: "2027-02-28", added: "2026-12-29", sample: true
-  },
-  {
-    type: "discount", store: "Sample Home", title: "End of season bedding sale",
-    save: "40%", category: "Home", url: "",
-    expires: "2027-02-15", added: "2026-12-28", note: "Price drops in the cart", sample: true
-  },
-  {
-    type: "coupon", store: "Sample Kitchen", title: "$10 off your first food order",
-    save: "$10", code: "SAMPLE10", category: "Food", url: "",
-    expires: "2027-03-15", added: "2026-12-28", note: "New customers only", sample: true
-  },
-  {
-    type: "coupon", store: "Sample Beauty", title: "Free delivery on skincare",
-    save: "Free", saveLabel: "delivery", code: "SAMPLESHIP", category: "Beauty", url: "",
-    expires: "", added: "2026-12-27", sample: true
-  },
-  {
-    type: "deal", store: "Sample Sports", title: "Running shoes, all sizes",
-    price: 90, was: 120, currency: "AUD", category: "Fashion", url: "",
-    expires: "2027-03-01", added: "2026-12-26", sample: true
-  },
-  {
-    type: "discount", store: "Sample Travel", title: "Weekday hotel stays",
-    save: "15%", category: "Travel", url: "",
-    expires: "2027-04-30", added: "2026-12-25", sample: true
-  }
+{
+"type": "coupon",
+"store": "Enjoy the wood",
+"title": "40% off on your whole cart",
+"save": "40%",
+"code": "BIGDROP2026",
+"category": "Home",
+"url": "https://enjoythewood.com?sca_ref=5420267.JcKD2QarbY&utm_source=uppromote&utm_medium=affiliate&utm_campaign=classic-commission-rate-15%25&utm_term=Abdullah-Nadeem&utm_content=5420267",
+"expires": "",
+"added": "2026-12-29"
+},
+{
+"type": "coupon",
+"store": "Enjoy the wood",
+"title": "25% off on your whole cart",
+"save": "25%",
+"code": "get25off",
+"category": "Home",
+"url": "https://enjoythewood.com?sca_ref=7571260.VVrqQSV5vN&utm_source=uppromote&utm_medium=affiliate&utm_campaign=classic-commission-rate-15%25&utm_term=Abood-ayy&utm_content=7571260",
+"expires": "",
+"added": "2026-12-30"
+},
+{
+"type": "coupon",
+"store": "Wood Bests",
+"title": "Upto 60% off on your whole cart",
+"save": "upto 60%",
+"code": "WINTERSALE",
+"category": "Home",
+"url": "https://woodbests.com/?ref=atmkygwg",
+"expires": "",
+"added": "2026-12-30"
+},
+{
+"type": "coupon",
+"store": "homer steel",
+"title": "Upto 55% off on your whole cart",
+"save": "Upto 55%",
+"code": "megadeal",
+"category": "Home",
+"url": "https://www.homersteel.com/?ref=megadeal",
+"expires": "",
+"added": "2026-12-30"
+},
+{
+  "type": "coupon",
+  "store": "Enjoy the wood",
+  "title": "Flat 25% off on your whole purchase hurry up before the code expire",
+  "save": "25%",
+  "code": "SAVE25OFF",
+  "category": "Home",
+  "url": "https://enjoythewood.com?sca_ref=6269906.lv1yNdvVAk&utm_source=uppromote&utm_medium=affiliate&utm_campaign=classic-commission-rate-15%25&utm_term=Abdullah-Nadeem&utm_content=6269906",
+  "expires": "",
+  "added": "2026-12-30"
+},
 ];
