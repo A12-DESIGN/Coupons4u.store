@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit a coupon | Coupon4u</title>
+  <meta name="description" content="Found a code or a sale that works? Send it to Coupon4u and help other shoppers pay less.">
+  <link rel="canonical" href="https://coupon4u.store/submit">
+  <meta name="theme-color" content="#ffd21f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Coupon4u home">Coupon<b>4</b>u</a>
+    <a class="btn" href="index.html">See all deals</a>
+  </header>
+
+  <main class="wrap submit">
+    <div class="intro">
+      <h1>Found a good one? Pass it on.</h1>
+      <p>We check every ticket before it goes on the site.</p>
+      <div id="preview" class="preview" aria-hidden="true"></div>
+    </div>
+
+    <form id="form" class="panel">
+      <fieldset class="types">
+        <legend>What are you sending?</legend>
+        <label><input type="radio" name="type" value="coupon" checked><span>Coupon code</span></label>
+        <label><input type="radio" name="type" value="deal"><span>Product deal</span></label>
+        <label><input type="radio" name="type" value="discount"><span>Sale, no code</span></label>
+      </fieldset>
+
+      <label class="field"><span>Store</span><input name="store" required maxlength="40" autocomplete="off"></label>
+      <label class="field"><span>What do shoppers get?</span><input name="title" required maxlength="80" placeholder="20% off all shoes" autocomplete="off"></label>
+
+      <div class="pair">
+        <label class="field" data-for="coupon"><span>Coupon code</span><input name="code" required maxlength="40" autocomplete="off" spellcheck="false"></label>
+        <label class="field" data-for="coupon discount"><span>Saving</span><input name="save" required maxlength="10" placeholder="20% or USD 10" autocomplete="off"></label>
+        <label class="field full" data-for="deal"><span>Currency</span>
+          <select name="currency">
+            <option value="USD">USD, US dollar</option><option value="AUD">AUD, Australian dollar</option>
+            <option value="GBP">GBP, British pound</option><option value="EUR">EUR, euro</option>
+            <option value="CAD">CAD, Canadian dollar</option><option value="NZD">NZD, New Zealand dollar</option>
+            <option value="AED">AED, UAE dirham</option><option value="INR">INR, Indian rupee</option>
+            <option value="PKR">PKR, Pakistani rupee</option>
+          </select>
+        </label>
+        <label class="field" data-for="deal"><span>Price now</span><input name="price" type="number" min="0" step="any" required></label>
+        <label class="field" data-for="deal"><span>Price before</span><input name="was" type="number" min="0" step="any" required></label>
+      </div>
+
+      <label class="field"><span>Link to the offer</span><input name="url" type="url" required maxlength="500" placeholder="https://" pattern="https?://.+"></label>
+
+      <div class="pair">
+        <label class="field"><span>Category</span>
+          <select name="category">
+            <option>Fashion</option><option>Electronics</option><option>Food</option><option>Home</option>
+            <option>Beauty</option><option>Travel</option><option>Other</option>
+          </select>
+        </label>
+        <label class="field"><span>Last day (optional)</span><input name="expires" type="date"></label>
+      </div>
+
+      <label class="field"><span>Terms (optional)</span><input name="note" maxlength="80" placeholder="Orders over $50" autocomplete="off"></label>
+      <label class="field"><span>Your email (optional)</span><input name="email" type="email" maxlength="120" autocomplete="email"><small>Only used if we have a question about this coupon.</small></label>
+
+      <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button id="send" class="btn wide" type="submit">Send coupon</button>
+      <p id="status" class="status" role="status"></p>
+    </form>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Send only codes that are meant to be public. Personal or single-use codes will not be listed.</p>
+      <a href="index.html">See all deals</a>
+    </div>
+  </footer>
+  <script src="config.js"></script>
+  <script src="ticket.js"></script>
+  <script src="submit.js"></script>
+</body>
+</html>

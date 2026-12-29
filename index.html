@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coupon4u: coupons, deals and discounts</title>
+  <meta name="description" content="Find coupon codes, deals and discounts in one place. Copy a code, open the store and pay less.">
+  <link rel="canonical" href="https://coupon4u.store/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coupon4u.store/">
+  <meta property="og:title" content="Coupon4u: coupons, deals and discounts">
+  <meta property="og:description" content="Check here before you check out.">
+  <meta property="og:image" content="https://coupon4u.store/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffd21f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#deals">Skip to deals</a>
+  <header class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Coupon4u home">Coupon<b>4</b>u</a>
+    <a class="btn" href="submit.html">Submit a coupon</a>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <h1>Check here before you check out.</h1>
+        <form id="search-form" class="search" role="search">
+          <label class="sr" for="search">Search stores or products</label>
+          <input id="search" type="search" placeholder="Search a store or product" autocomplete="off">
+          <button class="btn" type="submit">Search</button>
+        </form>
+      </div>
+      <div id="featured"></div>
+    </section>
+
+    <section class="wrap" id="deals" aria-label="All deals">
+      <p id="sample-note" class="sample-note" hidden>These are example tickets. The stores and codes are not real.</p>
+      <div class="filters">
+        <div class="tabs" role="group" aria-label="Show">
+          <button type="button" data-type="all" aria-pressed="true">All <span></span></button>
+          <button type="button" data-type="coupon" aria-pressed="false">Coupons <span></span></button>
+          <button type="button" data-type="deal" aria-pressed="false">Deals <span></span></button>
+          <button type="button" data-type="discount" aria-pressed="false">Discounts <span></span></button>
+        </div>
+        <div class="selects">
+          <label class="sr" for="category">Category</label>
+          <select id="category"><option value="">All categories</option></select>
+          <label class="sr" for="sort">Sort by</label>
+          <select id="sort"><option value="new">Newest first</option><option value="ending">Ending soonest</option></select>
+        </div>
+      </div>
+      <div id="list" class="list"></div>
+      <div id="empty" class="empty" hidden>
+        <p id="empty-text">Nothing matches that search. Try a shorter word or another category.</p>
+        <button id="reset" class="btn" type="button">Show all deals</button>
+      </div>
+      <noscript><p>Turn on JavaScript in your browser to see the deals.</p></noscript>
+    </section>
+  </main>
+  <p id="live" class="sr" aria-live="polite"></p>
+
+  <footer>
+    <div class="wrap">
+      <p>Some links earn us a commission when you buy. You pay the same price. Stores can change or end an offer at any time, so check the total before you pay.</p>
+      <a href="submit.html">Submit a coupon</a>
+    </div>
+  </footer>
+  <script src="config.js"></script>
+  <script src="deals.js"></script>
+  <script src="ticket.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
