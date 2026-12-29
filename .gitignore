@@ -1,1 +1,3 @@
 Claude outputs/
+.wrangler/
+node_modules/

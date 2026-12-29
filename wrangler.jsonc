@@ -1,0 +1,9 @@
+{
+  // Cloudflare reads this file each time the site is published.
+  "name": "coupons4u-store",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}

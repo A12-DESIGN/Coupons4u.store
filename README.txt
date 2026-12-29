@@ -1,4 +1,4 @@
-COUPONS4U.STORE
+COUPON4U.STORE
 
 See it now: double-click index.html.
 
@@ -12,14 +12,9 @@ RECEIVE SUBMITTED COUPONS (free, up to 250 a month)
 Each submission arrives by email with a block ready to paste into deals.js.
 Check the code and the link yourself before you publish it.
 
-PUT IT ONLINE (free)
-1. Put these files in a GitHub repository.
-2. Cloudflare dashboard > Workers & Pages > create a Pages project > connect the repository.
-   Leave the build command empty. The output folder is the main folder (/).
-3. Add coupons4u.store to Cloudflare on the free plan. It gives you two nameservers.
-4. GoDaddy > your domain > DNS > Nameservers > Change > I'll use my own nameservers.
-   Paste both. If DNSSEC is on, turn it off first.
-5. In the Pages project, open Custom domains and add coupons4u.store.
+PUBLISH CHANGES
+The site is hosted free on Cloudflare (Workers & Pages > coupons4u-store).
+Every change pushed to the main branch on GitHub goes live by itself.
 
 CURRENCY
 Each deal can have its own: currency: "AUD". Without one it uses the default in config.js (USD).
