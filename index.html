@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Coupon4u: coupons, deals and discounts</title>
+  <title>Coupon4u: coupon codes, deals and discounts</title>
   <meta name="description" content="Find coupon codes, deals and discounts in one place. Copy a code, open the store and pay less.">
   <link rel="canonical" href="https://coupon4u.store/">
   <meta property="og:type" content="website">
@@ -15,6 +15,7 @@
   <meta name="theme-color" content="#ffd21f">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <!--DATA-->
 </head>
 <body>
   <a class="skip" href="#deals">Skip to deals</a>
@@ -52,13 +53,15 @@
           <select id="sort"><option value="new">Newest first</option><option value="ending">Ending soonest</option></select>
         </div>
       </div>
-      <div id="list" class="list"></div>
+      <div id="list" class="list"><!--LIST--></div>
       <div id="empty" class="empty" hidden>
         <p id="empty-text">Nothing matches that search. Try a shorter word or another category.</p>
         <button id="reset" class="btn" type="button">Show all deals</button>
       </div>
       <noscript><p>Turn on JavaScript in your browser to see the deals.</p></noscript>
     </section>
+
+    <!--STORES-->
   </main>
   <p id="live" class="sr" aria-live="polite"></p>
 

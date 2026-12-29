@@ -15,6 +15,7 @@ Check the code and the link yourself before you publish it.
 PUBLISH CHANGES
 The site is hosted free on Cloudflare (Workers & Pages > coupons4u-store).
 Every change pushed to the main branch on GitHub goes live by itself.
+build.js runs on Cloudflare and makes a page for each store from deals.js.
 
 CURRENCY
 Each deal can have its own: currency: "AUD". Without one it uses the default in config.js (USD).

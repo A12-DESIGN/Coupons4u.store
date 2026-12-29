@@ -125,6 +125,22 @@ select { font: inherit; color: inherit; background: var(--paper); border: 0; bor
 .empty { padding: 48px 0; }
 .empty p { font-size: 1.25rem; margin-bottom: 20px; }
 
+/* Store pages */
+.stores { padding-bottom: 72px; }
+.stores h2, .how h2 { font-size: 1.5rem; line-height: 1.2; margin-bottom: 16px; }
+.stores div { display: flex; flex-wrap: wrap; gap: 8px; }
+.stores a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 2px solid var(--ink); border-radius: 4px; color: inherit; font-weight: 650; text-decoration: none; }
+.stores a span { font-weight: 400; }
+.stores a:hover { background: var(--ink); color: #fff; }
+.store-page { padding-block: 24px 64px; }
+.store-page h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); }
+.crumb { margin-bottom: 16px; }
+.crumb a { color: inherit; display: inline-block; padding-block: 8px; }
+.intro-text { font-size: 1.125rem; margin: 16px 0 32px; }
+.how { margin-top: 56px; max-width: 62ch; }
+.how ol { margin: 0 0 16px; padding-left: 1.3em; }
+.how li { margin-bottom: 6px; }
+
 /* Submit page */
 .submit { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; padding-block: 48px 88px; align-items: start; }
 .submit h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); }
