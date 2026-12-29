@@ -41,7 +41,7 @@ h1 {
 
 /* Header and buttons */
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 20px; }
-.logo { color: var(--ink); text-decoration: none; font-size: 1.5rem; font-weight: 850; letter-spacing: -.03em; }
+.logo { white-space: nowrap; color: var(--ink); text-decoration: none; font-size: 1.5rem; font-weight: 850; letter-spacing: -.03em; }
 .logo b { display: inline-block; font-weight: 900; background: var(--ink); color: var(--yellow); padding: 0 .28em; margin: 0 .1em; transform: rotate(-6deg); }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 18px;
@@ -95,7 +95,7 @@ input::placeholder { color: var(--soft); opacity: 1; }
 .price strong { font-size: 1.125rem; margin-right: 8px; }
 .price s, .note, .ends { color: var(--soft); }
 .note { margin-top: 6px; font-size: .9375rem; }
-.foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 16px; min-height: 60px; font-size: .9375rem; }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 16px; min-height: 60px; font-size: .9375rem; }
 .ends.soon { color: var(--deal); font-weight: 650; }
 .code-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 14px; font-size: .9375rem; }
 .code-row code {
@@ -184,6 +184,11 @@ footer :focus-visible { outline-color: var(--yellow); }
   .selects select { flex: 1; }
   .panel { padding: 20px 16px; }
   footer .wrap { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 380px) {
+  .bar { gap: 10px; }
+  .logo { font-size: 1.25rem; }
+  .bar .btn { padding-inline: 12px; font-size: .9375rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
