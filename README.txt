@@ -1,4 +1,4 @@
-COUPON4U.STORE
+COUPONS4U.STORE
 
 See it now: double-click index.html.
 
@@ -16,10 +16,10 @@ PUT IT ONLINE (free)
 1. Put these files in a GitHub repository.
 2. Cloudflare dashboard > Workers & Pages > create a Pages project > connect the repository.
    Leave the build command empty. The output folder is the main folder (/).
-3. Add coupon4u.store to Cloudflare on the free plan. It gives you two nameservers.
+3. Add coupons4u.store to Cloudflare on the free plan. It gives you two nameservers.
 4. GoDaddy > your domain > DNS > Nameservers > Change > I'll use my own nameservers.
    Paste both. If DNSSEC is on, turn it off first.
-5. In the Pages project, open Custom domains and add coupon4u.store.
+5. In the Pages project, open Custom domains and add coupons4u.store.
 
 CURRENCY
 Each deal can have its own: currency: "AUD". Without one it uses the default in config.js (USD).

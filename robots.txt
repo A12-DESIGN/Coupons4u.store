@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://coupon4u.store/sitemap.xml
+Sitemap: https://coupons4u.store/sitemap.xml

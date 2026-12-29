@@ -58,8 +58,8 @@
     var d = deal();
     var data = {
       access_key: window.SITE.formKey,
-      subject: "New " + d.type + " for Coupon4u: " + d.store,
-      from_name: "Coupon4u.store",
+      subject: "New " + d.type + " for Coupons4u: " + d.store,
+      from_name: "Coupons4u.store",
       type: d.type, store: d.store, title: d.title,
       link: d.url, expires: d.expires || "No end date",
       paste_into_deals_js: JSON.stringify(d, null, 2) + ","
